@@ -63,3 +63,35 @@ INVESTIGACIÓN INICIAL.
 
 No se han integrado todavía estas fuentes en MARFIL OS.
 No existe una compilación instalable.
+
+## Resultados de revisión técnica
+
+### Device Tree
+Repositorio: VoltageOS-Devices/device_xiaomi_sweet
+Rama: 17.0
+Estado: localizada.
+
+### Vendor
+Repositorio: VoltageOS-Devices/vendor_xiaomi_sweet
+Rama: 17.0
+Estado: localizado. Blobs pendientes de revisión.
+
+### Device Tree común
+Repositorio: VoltageOS-Devices/device_xiaomi_sm6150-common
+Rama visible: 16.2
+Estado: no validado para Android 17.
+No integrar hasta localizar una rama compatible.
+
+### Kernel
+Repositorio: VoltageOS-Devices/kernel_xiaomi_sm6150
+Estado: repositorio localizado.
+Configuración específica para sweet: no confirmada.
+
+### Conclusión
+No existe todavía una combinación de fuentes
+completamente validada para MARFIL OS 17.
+
+Siguiente tarea:
+identificar el kernel y el árbol común correctos,
+verificar dependencias y preparar el manifiesto
+de compilación.
